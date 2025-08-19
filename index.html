@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="page-header">
+      <img src="./assets/logo/wsa-logo.svg" alt="" />
+      <h1 class="project-title">Image Carousel</h1>
+    </div>
+    <section class="carousel-wrapper">
+      <div class="carousel-slides-container">
+        <button class="prev-btn" onclick="changeSlide(-1)">
+          <img src="./assets/icons/arrow-prev.svg" alt="" />
+        </button>
+
+        <img
+          src="./assets/images/slide1.png"
+          onclick="openPopup(this)"
+          class="carousel-slide"
+        />
+        <img
+          src="./assets/images/slide2.png"
+          onclick="openPopup(this)"
+          alt=""
+          class="carousel-slide"
+        />
+        <img
+          src="./assets/images/slide3.png"
+          onclick="openPopup(this)"
+          alt=""
+          class="carousel-slide"
+        />
+
+        <button class="next-btn" onclick="changeSlide(1)">
+          <img src="./assets/icons/arrow-next.svg" alt="" />
+        </button>
+      </div>
+      <div class="carousel-dots">
+        <span class="dot" onclick="currentSlide(0)"></span>
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+      </div>
+    </section>
+    <p class="copyright-text">&copy; 2025 WSA. All Rights Reserved.</p>
+    <div id="imagePopup" class="popup" style="display: none">
+      <span class="close" onclick="closePopup()">×</span>
+      <div class="popup-content">
+        <img alt="Enlarged Image" id="popup-image" />
+      </div>
+    </div>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
